@@ -1,0 +1,363 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Samir Mandal — Portfolio</title>
+  <link rel="stylesheet" href="style.css" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800;900&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet" />
+</head>
+<body>
+
+  <!-- Cursor -->
+  <div class="cursor" id="cursor"></div>
+  <div class="cursor-follower" id="cursorFollower"></div>
+
+  <!-- Navigation -->
+  <nav class="nav" id="nav">
+    <div class="nav-inner">
+      <a href="#home" class="nav-logo">SM<span>.</span></a>
+      <ul class="nav-links">
+        <li><a href="#about">About</a></li>
+        <li><a href="#skills">Skills</a></li>
+        <li><a href="#projects">Projects</a></li>
+        <li><a href="#contact">Contact</a></li>
+      </ul>
+      <button class="menu-toggle" id="menuToggle" aria-label="Toggle menu">
+        <span></span><span></span><span></span>
+      </button>
+    </div>
+    <div class="mobile-menu" id="mobileMenu">
+      <a href="#about" class="mobile-link">About</a>
+      <a href="#skills" class="mobile-link">Skills</a>
+      <a href="#projects" class="mobile-link">Projects</a>
+      <a href="#contact" class="mobile-link">Contact</a>
+    </div>
+  </nav>
+
+  <!-- Hero -->
+  <section class="hero" id="home">
+    <div class="hero-bg">
+      <div class="orb orb-1"></div>
+      <div class="orb orb-2"></div>
+      <div class="orb orb-3"></div>
+      <div class="grid-lines"></div>
+    </div>
+    <div class="hero-content">
+      <div class="hero-badge">
+        <span class="badge-dot"></span>
+        Available for opportunities
+      </div>
+      <div class="hero-avatar-wrap">
+        <div class="hero-avatar">
+          <svg viewBox="0 0 120 120" fill="none" xmlns="http://www.w3.org/2000/svg">
+            <circle cx="60" cy="45" r="22" fill="url(#avatarGrad)"/>
+            <ellipse cx="60" cy="95" rx="35" ry="22" fill="url(#avatarGrad)"/>
+            <defs>
+              <linearGradient id="avatarGrad" x1="0" y1="0" x2="120" y2="120" gradientUnits="userSpaceOnUse">
+                <stop stop-color="#a78bfa"/>
+                <stop offset="1" stop-color="#06b6d4"/>
+              </linearGradient>
+            </defs>
+          </svg>
+          <div class="avatar-ring"></div>
+        </div>
+      </div>
+      <h1 class="hero-title">
+        <span class="hero-name">Samir Mandal</span>
+        <span class="hero-role">BCSIT Student <span class="accent">&</span> Developer</span>
+      </h1>
+      <p class="hero-bio">
+        Dedicated IT student with a strong foundation in programming, data analysis,
+        and software development. Passionate about IT solutions, entrepreneurship,
+        and continuous innovation.
+      </p>
+      <div class="hero-actions">
+        <a href="#projects" class="btn btn-primary">View My Work</a>
+        <a href="#contact" class="btn btn-ghost">Get In Touch</a>
+      </div>
+      <div class="hero-scroll">
+        <div class="scroll-line"></div>
+        <span>Scroll</span>
+      </div>
+    </div>
+  </section>
+
+  <!-- About -->
+  <section class="section" id="about">
+    <div class="container">
+      <div class="section-label">About Me</div>
+      <h2 class="section-title">Who I Am</h2>
+      <div class="about-grid">
+        <div class="about-text">
+          <p>I'm <strong>Samir Mandal</strong>, a BCSIT student at SAIM College, Kathmandu — driven by curiosity and a desire to build things that matter. My journey blends technical programming skills with creative design ability, making me comfortable across both worlds.</p>
+          <p>I'm proficient in C programming, HTML, graphic design tools like Adobe Photoshop and Illustrator, and I've taken on freelance IT projects to sharpen my real-world problem-solving skills.</p>
+          <p>Based in <strong>Jaleshwor, Mahottari, Nepal</strong> — I'm looking for opportunities to grow, collaborate, and build impactful digital experiences.</p>
+          <div class="about-stats">
+            <div class="stat">
+              <span class="stat-num">2+</span>
+              <span class="stat-label">Years Learning</span>
+            </div>
+            <div class="stat">
+              <span class="stat-num">3+</span>
+              <span class="stat-label">Languages</span>
+            </div>
+            <div class="stat">
+              <span class="stat-num">∞</span>
+              <span class="stat-label">Curiosity</span>
+            </div>
+          </div>
+        </div>
+        <div class="about-card-col">
+          <div class="about-card glass">
+            <div class="card-icon">🎓</div>
+            <div>
+              <div class="card-title">Education</div>
+              <div class="card-body">BCSIT — SAIM College, Kathmandu<br/><span class="muted">2025 – Present</span></div>
+            </div>
+          </div>
+          <div class="about-card glass">
+            <div class="card-icon">📍</div>
+            <div>
+              <div class="card-title">Location</div>
+              <div class="card-body">Jaleshwor-11, Mahottari, Nepal</div>
+            </div>
+          </div>
+          <div class="about-card glass">
+            <div class="card-icon">🏆</div>
+            <div>
+              <div class="card-title">Certification</div>
+              <div class="card-body">Adobe Illustrator — Code Himalaya, 2024</div>
+            </div>
+          </div>
+          <div class="about-card glass">
+            <div class="card-icon">💬</div>
+            <div>
+              <div class="card-title">Languages</div>
+              <div class="card-body">English · Nepali · Hindi</div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Skills -->
+  <section class="section section-dark" id="skills">
+    <div class="container">
+      <div class="section-label">Skills</div>
+      <h2 class="section-title">What I Can Do</h2>
+      <div class="skills-grid">
+        <div class="skill-category glass">
+          <h3 class="skill-cat-title">
+            <span class="cat-icon">⌨️</span> Technical
+          </h3>
+          <div class="skill-tags">
+            <span class="tag">HTML</span>
+            <span class="tag">C Programming</span>
+            <span class="tag">Problem Solving</span>
+            <span class="tag">Data Analysis</span>
+            <span class="tag">IT Solutions</span>
+          </div>
+        </div>
+        <div class="skill-category glass">
+          <h3 class="skill-cat-title">
+            <span class="cat-icon">🎨</span> Creative
+          </h3>
+          <div class="skill-tags">
+            <span class="tag">Adobe Photoshop</span>
+            <span class="tag">Adobe Illustrator</span>
+            <span class="tag">GIMP</span>
+            <span class="tag">Graphic Design</span>
+            <span class="tag">Content Creation</span>
+          </div>
+        </div>
+        <div class="skill-category glass">
+          <h3 class="skill-cat-title">
+            <span class="cat-icon">🧠</span> Soft Skills
+          </h3>
+          <div class="skill-tags">
+            <span class="tag">Leadership</span>
+            <span class="tag">Adaptability</span>
+            <span class="tag">Entrepreneurship</span>
+            <span class="tag">Communication</span>
+            <span class="tag">Continuous Learning</span>
+          </div>
+        </div>
+      </div>
+
+      <div class="skill-bars">
+        <div class="skill-bar-item">
+          <div class="bar-label"><span>HTML / Web</span><span class="bar-pct">75%</span></div>
+          <div class="bar-track"><div class="bar-fill" data-w="75"></div></div>
+        </div>
+        <div class="skill-bar-item">
+          <div class="bar-label"><span>C Programming</span><span class="bar-pct">65%</span></div>
+          <div class="bar-track"><div class="bar-fill" data-w="65"></div></div>
+        </div>
+        <div class="skill-bar-item">
+          <div class="bar-label"><span>Adobe Illustrator</span><span class="bar-pct">70%</span></div>
+          <div class="bar-track"><div class="bar-fill" data-w="70"></div></div>
+        </div>
+        <div class="skill-bar-item">
+          <div class="bar-label"><span>Adobe Photoshop</span><span class="bar-pct">60%</span></div>
+          <div class="bar-track"><div class="bar-fill" data-w="60"></div></div>
+        </div>
+        <div class="skill-bar-item">
+          <div class="bar-label"><span>Graphic Design</span><span class="bar-pct">68%</span></div>
+          <div class="bar-track"><div class="bar-fill" data-w="68"></div></div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Projects -->
+  <section class="section" id="projects">
+    <div class="container">
+      <div class="section-label">Projects & Work</div>
+      <h2 class="section-title">Things I've Built</h2>
+      <div class="projects-grid">
+
+        <div class="project-card glass">
+          <div class="project-accent" style="--c1:#a78bfa;--c2:#7c3aed;"></div>
+          <div class="project-top">
+            <div class="project-icon">▶</div>
+            <div class="project-links">
+              <a href="https://youtube.com/@sm_mark?si=4gYaYcbIHgkF3Yqc" target="_blank" class="proj-link">↗</a>
+            </div>
+          </div>
+          <h3 class="project-title">SM_Mark — YouTube Channel</h3>
+          <p class="project-desc">Content creation channel featuring work videos and photos. Combining technical and creative skills to produce engaging digital content.</p>
+          <div class="project-tags">
+            <span class="ptag">Content Creation</span>
+            <span class="ptag">Video Editing</span>
+            <span class="ptag">YouTube</span>
+          </div>
+        </div>
+
+        <div class="project-card glass">
+          <div class="project-accent" style="--c1:#06b6d4;--c2:#0284c7;"></div>
+          <div class="project-top">
+            <div class="project-icon">📸</div>
+            <div class="project-links">
+              <a href="https://www.instagram.com/sawdall" target="_blank" class="proj-link">↗</a>
+            </div>
+          </div>
+          <h3 class="project-title">Sawdall — Instagram</h3>
+          <p class="project-desc">Creative Instagram portfolio showcasing visual work, graphic designs, and photography. A curated digital gallery of creative output.</p>
+          <div class="project-tags">
+            <span class="ptag">Graphic Design</span>
+            <span class="ptag">Photography</span>
+            <span class="ptag">Instagram</span>
+          </div>
+        </div>
+
+        <div class="project-card glass">
+          <div class="project-accent" style="--c1:#f59e0b;--c2:#d97706;"></div>
+          <div class="project-top">
+            <div class="project-icon">💻</div>
+          </div>
+          <h3 class="project-title">Freelance IT Projects</h3>
+          <p class="project-desc">Designed and managed small-scale IT projects focusing on programming and problem-solving. Developed technical content related to Nepal Share Market using C and GIMP.</p>
+          <div class="project-tags">
+            <span class="ptag">C Programming</span>
+            <span class="ptag">GIMP</span>
+            <span class="ptag">Problem Solving</span>
+          </div>
+        </div>
+
+        <div class="project-card glass">
+          <div class="project-accent" style="--c1:#10b981;--c2:#059669;"></div>
+          <div class="project-top">
+            <div class="project-icon">🎓</div>
+          </div>
+          <h3 class="project-title">Adobe Illustrator Training</h3>
+          <p class="project-desc">Completed a professional certification in Adobe Illustrator at Code Himalaya, gaining hands-on expertise in vector graphics and digital illustration.</p>
+          <div class="project-tags">
+            <span class="ptag">Adobe Illustrator</span>
+            <span class="ptag">Vector Design</span>
+            <span class="ptag">Certified</span>
+          </div>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- Contact -->
+  <section class="section section-dark" id="contact">
+    <div class="container">
+      <div class="section-label">Contact</div>
+      <h2 class="section-title">Let's Connect</h2>
+      <div class="contact-grid">
+        <div class="contact-left">
+          <p class="contact-intro">I'm open to freelance projects, collaborations, and learning opportunities. Feel free to reach out — I'll get back to you as soon as possible.</p>
+          <div class="contact-links">
+            <a href="mailto:sameer135781@gmail.com" class="contact-item glass">
+              <span class="ci-icon">✉</span>
+              <div>
+                <div class="ci-label">Email</div>
+                <div class="ci-val">sameer135781@gmail.com</div>
+              </div>
+            </a>
+            <a href="tel:+9779817642099" class="contact-item glass">
+              <span class="ci-icon">📞</span>
+              <div>
+                <div class="ci-label">Phone</div>
+                <div class="ci-val">+977 9817642099</div>
+              </div>
+            </a>
+            <a href="https://www.instagram.com/sawdall" target="_blank" class="contact-item glass">
+              <span class="ci-icon">📷</span>
+              <div>
+                <div class="ci-label">Instagram</div>
+                <div class="ci-val">@sawdall</div>
+              </div>
+            </a>
+            <a href="https://youtube.com/@sm_mark" target="_blank" class="contact-item glass">
+              <span class="ci-icon">▶</span>
+              <div>
+                <div class="ci-label">YouTube</div>
+                <div class="ci-val">@sm_mark</div>
+              </div>
+            </a>
+          </div>
+        </div>
+        <form class="contact-form glass" id="contactForm">
+          <div class="form-group">
+            <label>Your Name</label>
+            <input type="text" placeholder="Enter your name" required />
+          </div>
+          <div class="form-group">
+            <label>Your Email</label>
+            <input type="email" placeholder="Enter your email" required />
+          </div>
+          <div class="form-group">
+            <label>Message</label>
+            <textarea rows="5" placeholder="Your message..." required></textarea>
+          </div>
+          <button type="submit" class="btn btn-primary w-full">Send Message</button>
+          <div class="form-success" id="formSuccess">Message sent! I'll get back to you soon.</div>
+        </form>
+      </div>
+    </div>
+  </section>
+
+  <!-- Footer -->
+  <footer class="footer">
+    <div class="footer-inner">
+      <span class="footer-logo">SM<span>.</span></span>
+      <p class="footer-copy">© 2025 Samir Mandal. Designed with passion.</p>
+      <div class="footer-socials">
+        <a href="https://www.instagram.com/sawdall" target="_blank">IG</a>
+        <a href="https://youtube.com/@sm_mark" target="_blank">YT</a>
+        <a href="mailto:sameer135781@gmail.com">@</a>
+      </div>
+    </div>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
